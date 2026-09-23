@@ -1,17 +1,11 @@
-import { uState, getRefs } from 'atlas-web';
-import { Div, H1, Button, Span } from 'atlas-web/dom';
+import {Div, H1, H2} from 'atlas-web/dom';
 
 
 export const AppView = () =>
 {
-  const state = uState({ count: 0 });
-  const { count } = getRefs(state);
   
   return Div({ className: 'container' },
-    H1({ textContent: '🌍 portfolio' }),
-    Div({ className: 'card' },
-      Span({ textContent: () => `Count: ${count()}` }),
-      Button({ textContent: 'Increment', onClick: () => state.count++ })
-    )
+      H1({ textContent: '🌍 portfolio', className: 'text-center' }),
+      H2({ textContent: 'A few projects I have done as a student in Computer Science' }),
   )
 }
