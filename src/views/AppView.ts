@@ -1,4 +1,6 @@
-import {Button, Div, H1, H2, I, Span} from 'atlas-web/dom';
+import {Div, H1, H2} from 'atlas-web/dom';
+import {ToggleButton} from "../components/ToggleButton.ts";
+
 
 
 export const AppView = () =>
@@ -13,23 +15,8 @@ export const AppView = () =>
           textContent: 'A few projects I have done as a student in Computer Science',
           className: 'md:text-5xl text-3xl dark:text-white'
       }),
-      Div({
-
-          },
-        Button({
-            className: 'cursor-pointer text-5xl text-zinc-300 dark:text-red-600 absolute bottom-10 left-10 p-3',
-            onclick: () => {
-                document.documentElement.classList.toggle('dark');
-                }
-        },
-            I({
-                className: "fa-solid fa-toggle-off"
-            }),
-
-            Span( {
-                textContent: 'Toggle',
-            })
-        )
+      Div({},
+            ToggleButton(),
       )
   )
 }
