@@ -1,5 +1,6 @@
 import {Div, H1, H2} from 'atlas-web/dom';
 import {ToggleButton} from "../components/ToggleButton.ts";
+import {Card} from "../components/Card.ts"
 
 
 
@@ -17,6 +18,7 @@ export const AppView = () =>
       }),
       Div({},
             ToggleButton(),
+            Card()
       )
   )
 }
