@@ -7,7 +7,7 @@ import {Card} from "../components/Card.ts"
 export const AppView = () =>
 {
 
-  return Div({ className: 'transition-colors duration-200 h-screen text-center bg-slate-200 text-black dark:bg-gray-800 dark:text-white' },
+  return Div({ className: 'transition-colors duration-200 h-screen text-center bg-light-background text-black dark:bg-gray-800 dark:text-white' },
       H1({
           textContent: 'My Portfolio',
           className: 'md:text-7xl text-5xl'
@@ -17,8 +17,8 @@ export const AppView = () =>
           className: 'md:text-5xl text-3xl dark:text-white'
       }),
       Div({},
-            ToggleButton(),
-            Card()
+          ToggleButton(),
+          Card()
       )
   )
 }
