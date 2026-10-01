@@ -7,7 +7,7 @@ import {BottomBanner} from "../components/BottomBanner.ts"
 export const AppView = () =>
 {
 
-  return Div({ className: 'transition-colors duration-200 h-screen text-center bg-light-background text-black dark:bg-gray-800 dark:text-white' },
+  return Div({ className: 'transition-colors duration-200 h-screen text-center bg-light-background text-black dark:bg-dark-background dark:text-white' },
       H1({
           textContent: 'My Portfolio',
           className: 'md:text-7xl text-5xl'
