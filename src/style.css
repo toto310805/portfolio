@@ -5,6 +5,7 @@
     --color-light-background: #E5DACF;
     --color-light-bottomBar: #D4C5B3;
     --color-dark-bottomBar: #263449;
+    --color-dark-background: #1E2939
 }
 
 @variant dark (&:where(.dark, .dark *))
