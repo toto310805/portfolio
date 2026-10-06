@@ -1,6 +1,7 @@
 import {Div, H1, H2} from 'atlas-web/dom';
 import {ToggleButton} from "../components/ToggleButton.ts";
 import {BottomBanner} from "../components/BottomBanner.ts"
+import {Card} from "../components/Card.ts";
 
 
 
@@ -20,5 +21,14 @@ export const AppView = () =>
           ToggleButton(),
           BottomBanner()
       ),
+      Div({
+          className: 'place-items-start h-85 ml-60 mt-20',
+          },
+          Div({
+              className: 'mt-10 text-4xl bg-red-600 w-110 h-50'
+          },
+              Card(),
+          )
+      )
   );
 }
