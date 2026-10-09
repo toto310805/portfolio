@@ -4,9 +4,13 @@
 @theme {
     --color-light-background: #E5DACF;
     --color-light-bottomBar: #D4C5B3;
-    --color-dark-background: #1F2937;
+    ;
     --color-dark-bottomBar: #263449;
     --color-dark-background: #1E2939
+}
+
+@utility bg-opacity {
+    --tw-parent-bg-color: --value(--color-*);
 }
 
 @variant dark (&:where(.dark, .dark *))
