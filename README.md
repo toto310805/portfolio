@@ -1,1 +1,1 @@
-This is my portfolio as a 3rd year student mase with the framework $\color{#cyan}\Atlas-Web{cyan}$ and tailwindCSS.
+This is my portfolio as a 3rd year student mase with the framework $\color{#52F7F0}\Atlas-Web and tailwindCSS.
