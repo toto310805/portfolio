@@ -25,7 +25,7 @@ export const AppView = () =>
           className: 'place-items-start h-85 ml-60 mt-20',
           },
           Div({
-              className: 'cursor-pointer mt-10 text-4xl bg-gradient-to-br from-white/40 to-white/30 backdrop-blur-xl rounded-xl border-t border-l border-white/60 border-b border-r border-white/20 shadow-[0_8px_32px_0_rgba(31,38,135,0,07)] shadow-[inset_0_1px_2px_rgba(255,255,255,0,4)] w-110 h-50'
+              className: 'mt-10 text-4xl bg-gradient-to-br from-white/40 to-white/30 backdrop-blur-xl rounded-xl border-t border-l border-white/60 border-b border-r border-white/20 shadow-[0_8px_32px_0_rgba(31,38,135,0,07)] shadow-[inset_0_1px_2px_rgba(255,255,255,0,4)] w-110 h-50'
           },
               Card(),
           )
