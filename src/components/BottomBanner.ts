@@ -1,15 +1,13 @@
-import {Div, P} from "atlas-web/dom";
-
-
+import {Footer, P} from "atlas-web/dom";
 
 export const BottomBanner = () => {
-    return Div({
-        className: 'bg-light-bottomBar border-t border-gray-600 dark:bg-dark-bottomBar dark:border-black fixed bottom-0 h-30 w-full left-0',
+    return Footer({
+        className: 'bg-light-bottomBar border-t border-[#A8957F] dark:bg-dark-bottomBar dark:border-black w-full py-6',
         },
 
         P({
             className: 'text-xl text-center',
-            textContent: 'Thomas SCHMITT'
+            textContent: `© ${new Date().getFullYear()} Thomas SCHMITT`
         })
     )
 }

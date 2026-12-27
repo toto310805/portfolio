@@ -6,7 +6,9 @@
     --color-light-bottomBar: #D4C5B3;
     ;
     --color-dark-bottomBar: #263449;
-    --color-dark-background: #1E2939
+    --color-dark-background: #1E2939;
+    --color-light-accent: #9A3F1D;
+    --color-dark-accent: #E8A87C;
 }
 
 @utility bg-opacity {
