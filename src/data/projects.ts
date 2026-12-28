@@ -14,9 +14,15 @@ export const projects: Project[] = [
         url: 'https://git-castres.iut-tlse3.fr/ssl5349a/s5_sae'
     },
     {
-        title: 'Fleur Extension for VsCode',
-        description: 'Brings the Fleur programming language to VsCode, with syntax highlighting and a dedicated color theme.',
-        tags: ['TypeScript', 'VsCode API'],
+        title: 'Fleur Extension for VS Code',
+        description: 'Brings the Fleur programming language to VS Code, with syntax highlighting and a dedicated color theme.',
+        tags: ['TypeScript', 'VS Code API'],
         url: 'https://github.com/toto310805/fleurExtension'
+    },
+    {
+        title: 'File sorter',
+        description: 'Sorts all the files in a given folder.',
+        tags: ['Python'],
+        url: 'https://github.com/toto310805/trieur-de-fichiers'
     }
 ];
