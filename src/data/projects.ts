@@ -10,7 +10,7 @@ export const projects: Project[] = [
     {
         title: 'Predictive maintenance application',
         description: 'A university project (SAE) carried out during the 5th semester of my degree.',
-        tags: ['University project'],
+        tags: ['Svelte', 'NodeJS', 'PostgreSQL', 'HTML', 'CSS', 'University Project'],
         url: 'https://git-castres.iut-tlse3.fr/ssl5349a/s5_sae'
     },
     {
@@ -24,5 +24,11 @@ export const projects: Project[] = [
         description: 'Sorts all the files in a given folder.',
         tags: ['Python'],
         url: 'https://github.com/toto310805/trieur-de-fichiers'
+    },
+    {
+        title: 'Discord bot',
+        description: 'A bot that can be added to any Discord server.',
+        tags: ['Python', 'Bot'],
+        url: 'https://github.com/toto310805/discord-bot'
     }
 ];
